@@ -99,7 +99,9 @@ const Q = [
     ["“다른 병원과 달리 부작용 걱정이 없습니다.”"]]},
   {id:"time", type:"single", title:"일주일에 블로그 글에 쓸 수 있는 시간은요?", opts:[
     ["1시간 이하",""],["1~3시간",""],["3~5시간",""],["5시간 이상",""]]},
-  {id:"goal", type:"text", optional:true, title:"3개월 뒤, 혼자 할 수 있게 되고 싶은 것은 무엇인가요?", lead:"걱정되는 점이나 꼭 배우고 싶은 것도 함께 적어 주셔도 좋습니다.", ph:"예: 일주일에 한 편은 혼자 올리고 싶어요", hint:"건너뛰셔도 됩니다."}
+  {id:"goal", type:"text", optional:true, title:"3개월 뒤, 혼자 할 수 있게 되고 싶은 것은 무엇인가요?", ph:"예: 일주일에 한 편은 혼자 올리고 싶어요", hint:"건너뛰셔도 됩니다."},
+  {id:"want_learn", type:"text", title:"이 강의에서 무엇을 배우고 싶으세요?", lead:"블로그가 아니어도 괜찮습니다. 일하면서 AI로 해 보고 싶었던 것을 자유롭게 적어 주세요.", ph:"예: 상담 때 받은 질문을 정리해서 글감으로 만들고 싶어요", hint:"생각나는 대로 여러 가지 적으셔도 됩니다."},
+  {id:"wish", type:"text", optional:true, title:"강의에 바라는 점이나 걱정되는 점이 있으면 자유롭게 적어 주세요.", lead:"속도, 시간, 방식 무엇이든 좋습니다.", ph:"예: 컴퓨터가 서툴러서 천천히 따라가고 싶어요", hint:"건너뛰셔도 됩니다."}
 ];
 
 const $ = s => document.querySelector(s);
@@ -150,7 +152,7 @@ function welcome(){
     <img class="hero-logo" src="logo-v.svg" alt="어디암요양 CANCER CARE GUIDE">
     <h1>${hi}<br>AI로 블로그 쓰기,<br>함께 시작해요.</h1>
     <p class="lead">3개월 동안 매주 한 번 만나 AI로 블로그 글 쓰는 법을 익힙니다. 수업을 두 분께 맞추려고 먼저 몇 가지만 묻습니다. 시험이 아니니 편하게 답해 주세요.</p>
-    <div class="meta"><span>질문 ${Q.length}개</span><span>약 5분</span><span>환자 정보는 적지 않기</span></div>
+    <div class="meta"><span>질문 ${Q.length}개</span><span>약 7분</span><span>환자 정보는 적지 않기</span></div>
     <div class="row"><button class="go" id="start">시작하기</button><span class="enter">Enter ↵</span></div>
     <p class="foot">어디암요양 AI 블로그 클래스</p>
   </section>`;
